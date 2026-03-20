@@ -1,0 +1,25 @@
+# Python
+venv/
+**/__pycache__/
+*.pyc
+
+# Backend env/logs
+backend/venv/
+backend/uvicorn.err
+backend/uvicorn.out
+backend/upload_error.log
+
+# Editor & OS
+.vscode/
+.DS_Store
+
+# Node
+node_modules/
+frontend/node_modules/
+dist/
+
+# Local test artifacts
+.playwright-mcp/
+
+# Build
+build/
